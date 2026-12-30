@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        // 国内可达的 Gradle 插件镜像，解决 plugins.gradle.org 连接不稳
+        maven { url = uri("https://maven.aliyun.com/repository/gradle-plugin") }
+        maven { url = uri("https://neoforged.forgecdn.net/releases") }
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
